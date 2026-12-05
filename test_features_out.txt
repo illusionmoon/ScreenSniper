@@ -1,0 +1,21 @@
+[PASS] Pillow 可用
+[PASS] 马赛克：同一色块内像素一致  (255, 0, 0, 255) vs (255, 0, 0, 255)
+[PASS] 马赛克：确实改变了图像
+[PASS] 模糊：确实改变了图像
+[PASS] 模糊：硬边被抹平（不再是纯色）  rgb=(255, 163, 0, 255)
+[PASS] 区域特效：选区内被改  #0000ff -> #ffff00
+[PASS] 区域特效：选区外保持不变  #ffff00
+[PASS] 区域模糊：生效
+[PASS] 编辑器：马赛克改到像素
+[PASS] 编辑器：撤销能还原像素
+[PASS] 编辑器：带水印保存成功  C:\Users\ADMINI~1\AppData\Local\Temp\ss_wm_case.png
+[PASS] 编辑器：水印可回读  '内部资料-张三'
+[PASS] 编辑器：未启用水印时不写入  None
+[PASS] 水印：强制走 PNG  C:\Users\ADMINI~1\AppData\Local\Temp\ss_wm_jpg.png
+[PASS] 钉图：可见
+[PASS] 钉图：置顶
+[PASS] 钉图：无边框
+[PASS] 钉图：可缩放  300 -> 450
+[PASS] 钉图：可关闭
+
+==== 19 passed, 0 failed ====
